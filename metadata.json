@@ -1,0 +1,8 @@
+{
+  "name": "NYSC Admin Dashboard",
+  "description": "An admin dashboard for NYSC to manage and record attendance, view statistics, handle payments, and manage settings.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
